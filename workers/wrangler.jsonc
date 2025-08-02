@@ -1,0 +1,9 @@
+{
+  "name": "osscillator-x",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-01",
+  "vars": {
+    "REPO_OWNER": "WAQASCHANNA",
+    "REPO_NAME": "osscillator-x"
+  }
+}

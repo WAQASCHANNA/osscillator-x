@@ -1,0 +1,3 @@
+@echo off
+echo Starting QLDB local simulator...
+node qldb-local.js

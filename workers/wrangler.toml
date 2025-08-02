@@ -1,0 +1,10 @@
+name = "osscillator-x"
+main = "src/index.ts"
+compatibility_date = "2025-07-30"
+
+[vars]
+# Add your environment variables here
+
+# Local development configuration
+[dev]
+port = 8787
